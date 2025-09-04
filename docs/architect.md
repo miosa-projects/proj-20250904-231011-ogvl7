@@ -1,0 +1,1 @@
+Architecture design for: Build a simple Express.js REST API with endpoints for user management (CRUD operations). Include package.json with missing dependencies, syntax errors in routes, and missing build scripts. Use MongoDB for data storage.
